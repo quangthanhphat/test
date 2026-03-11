@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C\u002B\u002B\\ng\u00E0y 5\\b\u00E0i t\u1EADp ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB7583AF-0D1B-4B68-9927-8F3250495081}|B\u00E0i 1 ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5.vcxproj|D:\\C\u002B\u002B\\ng\u00E0y 5\\b\u00E0i t\u1EADp ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{CB7583AF-0D1B-4B68-9927-8F3250495081}|B\u00E0i 1 ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5.vcxproj|solutionrelative:B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "b1ng5.cpp",
+              "DocumentMoniker": "D:\\C\u002B\u002B\\ng\u00E0y 5\\b\u00E0i t\u1EADp ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp",
+              "RelativeDocumentMoniker": "B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp",
+              "ToolTip": "D:\\C\u002B\u002B\\ng\u00E0y 5\\b\u00E0i t\u1EADp ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp*",
+              "RelativeToolTip": "B\u00E0i 1 ng\u00E0y 5\\b1ng5.cpp*",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAgwA8AAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2026-03-06T04:46:39.442Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
